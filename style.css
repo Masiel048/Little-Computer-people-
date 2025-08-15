@@ -1,0 +1,59 @@
+body {
+  font-family: sans-serif;
+  background: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.app {
+  background: white;
+  padding: 1em;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.house {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1em;
+  position: relative;
+}
+.room {
+  width: 100px;
+  height: 100px;
+  background: #eee;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9em;
+}
+#person {
+  position: absolute;
+  font-size: 2em;
+  transition: all 0.5s ease;
+}
+.stats {
+  font-size: 0.9em;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-top: 1em;
+}
+.controls button {
+  flex: 1 1 45%;
+  font-size: 1.2em;
+  padding: 0.5em;
+  border: none;
+  border-radius: 8px;
+  background: #4cafef;
+  color: white;
+}
+.controls button:hover {
+  background: #3298db;
+}

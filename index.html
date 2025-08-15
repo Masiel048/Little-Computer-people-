@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Little Computer Person</title>
+</head>
+<body>
+<div class="app">
+  <h1>🏠 Little Computer Person</h1>
+  <div class="house">
+    <div class="room" id="kitchen">🍳 Küche</div>
+    <div class="room" id="living">🛋 Wohnzimmer</div>
+    <div class="room" id="bedroom">🛏 Schlafzimmer</div>
+    <div id="person">🙂</div>
+  </div>
+  <div class="stats">
+    <div>Hunger: <progress id="hunger" value="30" max="100"></progress></div>
+    <div>Müde: <progress id="energy" value="40" max="100"></progress></div>
+    <div>Langeweile: <progress id="fun" value="40" max="100"></progress></div>
+    <div>Einsamkeit: <progress id="social" value="40" max="100"></progress></div>
+    <p id="status"></p>
+  </div>
+  <div class="controls">
+    <button onclick="feed()">🍎 Füttern</button>
+    <button onclick="chat()">💬 Chatten</button>
+    <button onclick="dance()">🎵 Tanzen</button>
+    <button onclick="nap()">💤 Nickerchen</button>
+    <button onclick="readBook()">📖 Lesen</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
